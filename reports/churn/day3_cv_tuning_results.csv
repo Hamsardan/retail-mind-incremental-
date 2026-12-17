@@ -1,0 +1,4 @@
+Model,Train_Recall,CV_Recall,CV_Recall_Std,Gap,Best_Parameters
+SVM,0.8280873410056139,0.8193938076957128,0.0045000170491587225,0.00869353330990108,"{'model__C': 0.5, 'model__gamma': 'auto'}"
+Decision Tree,0.8023467994344479,0.7952987635243715,0.020045438552602518,0.007048035910076411,"{'model__max_depth': 4, 'model__min_samples_leaf': 1}"
+Random Forest,0.923412137349129,0.7765920059664174,0.004847505573784889,0.14682013138271155,"{'model__max_depth': 10, 'model__min_samples_leaf': 3, 'model__n_estimators': 250}"

@@ -1,0 +1,36 @@
+# RetailMind AI - Days 1-19
+pandas
+numpy
+scikit-learn
+joblib
+matplotlib
+
+# Churn, vision, and demand forecasting
+tensorflow
+xgboost
+
+# NLP and Gemini
+nltk
+transformers
+torch
+sentence-transformers
+google-genai
+python-dotenv
+
+# Creative and multimodal
+diffusers
+accelerate
+Pillow
+imageio
+scipy
+
+# RAG (Days 18-19)
+langchain-core
+langchain-text-splitters
+langchain-google-genai
+langchain-chroma
+chromadb
+
+# Notebooks
+jupyterlab
+ipykernel
